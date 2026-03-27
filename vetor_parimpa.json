@@ -1,0 +1,303 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 21:28:06",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 19
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 21:30:44",
+    "file": "vetor_parimpa.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-12 21:43:32",
+    "file": "vetor_parimpa.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 21:55:22",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 18
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 21:59:06",
+    "file": "vetor_parimpa.js",
+    "line": 5,
+    "column": 14
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 21:59:49",
+    "file": "vetor_parimpa.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:05:24",
+    "file": "vetor_parimpa.js",
+    "line": 16,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:08:34",
+    "file": "vetor_parimpa.js",
+    "line": 20,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 19
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 28
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:15:29",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:41",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 22:16:41",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 19
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-12 22:16:41",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 28
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:48",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 22:16:48",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 19
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-12 22:16:48",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 28
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:16:49",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:16:50",
+    "file": "vetor_parimpa.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:16:50",
+    "file": "vetor_parimpa.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:16:51",
+    "file": "vetor_parimpa.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:51",
+    "file": "vetor_parimpa.js",
+    "line": 5,
+    "column": 5
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 1,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 18
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 27
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 3,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 18
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 27
+  },
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "else",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 10,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "let",
+    "timestamp": "2026-03-12 22:16:52",
+    "file": "vetor_parimpa.js",
+    "line": 2,
+    "column": 1
+  }
+]

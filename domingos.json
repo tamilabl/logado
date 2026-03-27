@@ -1,0 +1,51 @@
+[
+  {
+    "keyword": "E",
+    "timestamp": "2026-02-27 19:59:40",
+    "file": "domingos.js",
+    "line": 5,
+    "column": 3
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 19:59:53",
+    "file": "domingos.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-02-27 20:48:09",
+    "file": "domingos.js",
+    "line": 2,
+    "column": 24
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:48:52",
+    "file": "domingos.js",
+    "line": 5,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:49:33",
+    "file": "domingos.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-02-27 20:51:35",
+    "file": "domingos.js",
+    "line": 7,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-02-27 22:27:58",
+    "file": "domingos.js",
+    "line": 15,
+    "column": 1
+  }
+]

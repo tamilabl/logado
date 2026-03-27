@@ -1,0 +1,65 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 20:15:16",
+    "file": "vetor_jogos.js",
+    "line": 1,
+    "column": 13
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-12 20:17:54",
+    "file": "vetor_jogos.js",
+    "line": 2,
+    "column": 13
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-12 20:19:08",
+    "file": "vetor_jogos.js",
+    "line": 3,
+    "column": 9
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-12 20:20:29",
+    "file": "vetor_jogos.js",
+    "line": 4,
+    "column": 1
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-12 20:23:22",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 3
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-12 20:23:32",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-12 20:29:14",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-12 20:29:16",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 7
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-12 20:29:18",
+    "file": "vetor_jogos.js",
+    "line": 6,
+    "column": 10
+  }
+]

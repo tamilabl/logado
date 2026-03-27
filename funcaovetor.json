@@ -1,0 +1,114 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:18:44",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 13
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:22:17",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 1
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-26 20:30:01",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 13
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:30:08",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 13
+  },
+  {
+    "keyword": "parseFloat",
+    "timestamp": "2026-03-26 20:30:40",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 13
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:30:46",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 13
+  },
+  {
+    "keyword": "var",
+    "timestamp": "2026-03-26 20:34:14",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 43
+  },
+  {
+    "keyword": "const",
+    "timestamp": "2026-03-26 20:34:14",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 43
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:34:14",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 43
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:34:14",
+    "file": "funcaovetor.js",
+    "line": 6,
+    "column": 43
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:34:42",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "prompt",
+    "timestamp": "2026-03-26 20:34:42",
+    "file": "funcaovetor.js",
+    "line": 8,
+    "column": 10
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 20:47:57",
+    "file": "funcaovetor.js",
+    "line": 2,
+    "column": 15
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:48:24",
+    "file": "funcaovetor.js",
+    "line": 4,
+    "column": 5
+  },
+  {
+    "keyword": "for",
+    "timestamp": "2026-03-26 20:49:30",
+    "file": "funcaovetor.js",
+    "line": 7,
+    "column": 5
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-26 21:16:21",
+    "file": "funcaovetor.js",
+    "line": 5,
+    "column": 22
+  }
+]

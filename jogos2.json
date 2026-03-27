@@ -1,0 +1,51 @@
+[
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-06 22:11:20",
+    "file": "jogos2.js",
+    "line": 1,
+    "column": 11
+  },
+  {
+    "keyword": "while",
+    "timestamp": "2026-03-06 22:15:09",
+    "file": "jogos2.js",
+    "line": 2,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:15:34",
+    "file": "jogos2.js",
+    "line": 3,
+    "column": 5
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 22:26:43",
+    "file": "jogos2.js",
+    "line": 2,
+    "column": 9
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 22:27:19",
+    "file": "jogos2.js",
+    "line": 6,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-06 22:27:38",
+    "file": "jogos2.js",
+    "line": 8,
+    "column": 1
+  },
+  {
+    "keyword": "E",
+    "timestamp": "2026-03-06 22:27:59",
+    "file": "jogos2.js",
+    "line": 8,
+    "column": 19
+  }
+]

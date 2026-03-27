@@ -1,0 +1,100 @@
+[
+  {
+    "keyword": "if",
+    "timestamp": "2026-03-25 21:36:51",
+    "file": "funcaooperacao.js",
+    "line": 2,
+    "column": 5
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:57:53",
+    "file": "funcaooperacao.js",
+    "line": 15,
+    "column": 10
+  },
+  {
+    "keyword": "parseInt",
+    "timestamp": "2026-03-25 21:59:00",
+    "file": "funcaooperacao.js",
+    "line": 16,
+    "column": 9
+  },
+  {
+    "keyword": "switch",
+    "timestamp": "2026-03-25 21:59:38",
+    "file": "funcaooperacao.js",
+    "line": 17,
+    "column": 1
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:00:34",
+    "file": "funcaooperacao.js",
+    "line": 19,
+    "column": 5
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:01:20",
+    "file": "funcaooperacao.js",
+    "line": 19,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:01:50",
+    "file": "funcaooperacao.js",
+    "line": 19,
+    "column": 26
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:02:16",
+    "file": "funcaooperacao.js",
+    "line": 21,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:02:41",
+    "file": "funcaooperacao.js",
+    "line": 21,
+    "column": 31
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:03:27",
+    "file": "funcaooperacao.js",
+    "line": 23,
+    "column": 9
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:03:56",
+    "file": "funcaooperacao.js",
+    "line": 23,
+    "column": 35
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:04:16",
+    "file": "funcaooperacao.js",
+    "line": 25,
+    "column": 13
+  },
+  {
+    "keyword": "break",
+    "timestamp": "2026-03-25 22:05:23",
+    "file": "funcaooperacao.js",
+    "line": 25,
+    "column": 46
+  },
+  {
+    "keyword": "alert",
+    "timestamp": "2026-03-25 22:07:23",
+    "file": "funcaooperacao.js",
+    "line": 27,
+    "column": 13
+  }
+]
